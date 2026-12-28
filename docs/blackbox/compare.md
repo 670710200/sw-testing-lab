@@ -4,7 +4,7 @@
 จำนวน 14 กรณี - `fastship_ai.md` --- Test Case ที่ AI ออกแบบ จำนวน 23 กรณี
 
 **เกณฑ์ที่ใช้เปรียบเทียบ:** Requirement ระบบ FastShip และเทคนิค Equivalence
-Partitioning (EP) กับ Boundary Value Analysis (BVA)
+Partitioning (EP) กับ Boundary Value Analysis (BVA) 
 
 ## 1. AI คิดได้ แต่ฉันไม่ได้คิด
 
